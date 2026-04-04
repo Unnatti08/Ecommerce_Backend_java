@@ -1,0 +1,72 @@
+
+welcome to pawzelle
+what do you want to buy
+>>categories displayed (1.harnesss 2.leashes 3.collars 4.festive 5.all)
+>>enter your choice
+>>dispay products according to choice also diplay price size
+(shall we keep price for all sizes same or diferent?)
+>>enter your choice
+>>enter size
+>> enter req quntity
+>>add to cart
+>> view cart or continue shopping(shall we keep continue shopping here or not)
+>>cart display
+>>checkout or continue shopping 
+>> bill displayed
+detaile to input => adress name cotact no 
+>>order received!!Happy Shopping!!
+>>continue shopping or exit
+(admin to be later decided)
+
+
+classes:
+//unnatti n Sharvi
+1.Main
+welcome to pawzelle
+what do you want to buy
+>>categories displayed (1.harnesss 2.leashes 3.collars 4.festive 5.all)
+>>enter your choice
+according to choice child classes harness leashes collars festive or all will be called
+quantity and size of entered product will be taken input
+add to cart option displayed
+cart class to be called
+discountable interface object
+bill class object
+Topay clas obj
+call display discountcalculate etc methods
+
+
+//Shriya Shravani
+2.Product class (parent to all categories child classes)
+
+price 
+size
+
+3.Harness/leashes/Collars/festive/all Child classes to class product
+display method to display products
+each product will have size and price
+
+
+4.Cart class
+display cart
+//sharvi n unnatti
+5.discountable interface
+applicable discount()
+6.parent calbill class => calculation of bill
+7.child class Topay => calculation of discount amt , display bill discounnt appicable and amt to be paid
+//Sharvi and unnatti
+8. Checkout class (inner class(check if local inner req or non static required) of Topay if possible)
+user info like name address and contact no
+//shriya and shravani
+Display() is inside checkout=>transaction successfull, Order Received! Happy Shopping!!
+
+
+
+concepts implemented:
+1.inheritance child classes and multiple using interfae
+2.polymorphism method overriding
+3.abstraction
+4.interface
+5.inner class 
+6.encapsulation
+
